@@ -1,4 +1,4 @@
-<a href="https://gavinorth.github.io/"><img src="./assets/nightfall.png" width="100%" alt="Gavinn — a moonlit skyline in ink"></a>
+﻿<a href="https://gavinorth.github.io/"><img src="./assets/nightfall.png" width="100%" alt="Gavinn — a moonlit skyline in ink"></a>
 
 <p align="center">
   <a href="https://gavinorth.github.io/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
@@ -11,7 +11,7 @@
 
 <img align="right" width="22%" src="./assets/midnight.svg" alt="Vinyl record with a bat on its label">
 
-I'm **Gavinn**, an Informatics Engineering student at UNISKA in Banjarmasin, Indonesia.
+I'm **Gavinn**, a web developer and game creator.
 
 I got into coding because I wanted to know how games were made. These days I build websites, design Roblox landscapes and turn my love of music into desktop apps.
 
