@@ -7,9 +7,9 @@
   <a href="https://gavinorth.github.io/kontak.html">Contact</a>
 </p>
 
-## Behind the screen
+<img src="./assets/signal.svg" width="100%" alt="Golden bat signal">
 
-<a href="https://gavinorth.github.io/my-space.html"><img align="right" width="18%" src="./assets/midnight.svg" alt="Open my music room" title="Open my music room"></a>
+## Behind the screen
 
 I'm **Gavinn**, a web developer and game creator.
 
@@ -17,7 +17,7 @@ I started coding to figure out how games were made. Now I build websites, shape 
 
 Try dragging the [3D knot](https://gavinorth.github.io/) or click the vinyl to see [what’s playing](https://gavinorth.github.io/my-space.html).
 
-<br clear="right">
+<a href="https://gavinorth.github.io/my-space.html"><img src="https://raw.githubusercontent.com/gavinorth/gavinorth/profile-cards/vinyl.svg" width="100%" alt="Spotify snapshot — click to see live activity in My Space"></a>
 
 <img src="./assets/gotham.svg" width="100%" alt="Gotham at night — select a project below to open its case file">
 
@@ -70,7 +70,7 @@ Try dragging the [3D knot](https://gavinorth.github.io/) or click the vinyl to s
   <img src="./assets/skills/RobloxStudio.svg" width="36" alt="Roblox Studio" title="Roblox Studio">
 </p>
 
----
+<a href="https://github.com/gavinorth?tab=repositories"><img src="https://raw.githubusercontent.com/gavinorth/gavinorth/profile-cards/statistics.svg" width="100%" alt="Gotham statistics and public contribution calendar with flying bats"></a>
 
 <details>
 <summary><strong>◆ &nbsp; The Riddler left a message</strong> &nbsp; <samp>22 · 09 · 14 · 25 · 12</samp></summary>

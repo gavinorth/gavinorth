@@ -1,0 +1,35 @@
+name: Gotham profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  push:
+    branches: [main]
+    paths: ['cards.mjs', '.github/workflows/cards.yml', 'assets/midnight.svg']
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh Spotify and the daily calendar
+        run: |
+          git fetch --depth=1 origin refs/heads/profile-cards:refs/remotes/origin/profile-cards
+          old=$(git rev-parse origin/profile-cards)
+          mkdir output
+          git show "$old:statistics.svg" > output/statistics.svg
+          node cards.mjs output
+          export GIT_INDEX_FILE="$RUNNER_TEMP/card-index"
+          git --work-tree="$PWD/output" add -f -- statistics.svg vinyl.svg
+          tree=$(git write-tree)
+          if [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then exit 0; fi
+          git config user.name gavinorth
+          git config user.email 371014484+gavinorth@users.noreply.github.com
+          # Keep one generated snapshot on this isolated branch.
+          new=$(git commit-tree "$tree" -m 'Update public profile cards')
+          git push --force-with-lease=refs/heads/profile-cards:"$old" origin "$new:refs/heads/profile-cards"
