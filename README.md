@@ -1,4 +1,4 @@
-﻿<a href="https://gavinorth.github.io/"><img src="./assets/nightfall.png" width="100%" alt="Gavinn — a moonlit skyline in ink"></a>
+<a href="https://gavinorth.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/nightfall.png"><img src="./assets/night-flight.webp" width="100%" alt="Gavinn — a moonlit skyline in ink"></picture></a>
 
 <p align="center">
   <a href="https://gavinorth.github.io/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
