@@ -29,7 +29,13 @@ My favorite details are the ones you can play with. Try spinning the [knot on my
 | [**Romeo & Juliet**](https://github.com/gavinorth/web-married-rj) | A wedding invitation told through illustrations, video and a scrolling story. |
 
 <p align="center">
-  <samp>HTML &nbsp; CSS &nbsp; JavaScript &nbsp; TypeScript &nbsp; React &nbsp; Electron &nbsp; Roblox Studio</samp>
+  <img src="./assets/skills/HTML.svg" width="11%" alt="HTML" title="HTML">
+  <img src="./assets/skills/CSS.svg" width="11%" alt="CSS" title="CSS">
+  <img src="./assets/skills/JavaScript.svg" width="11%" alt="JavaScript" title="JavaScript">
+  <img src="./assets/skills/TypeScript.svg" width="11%" alt="TypeScript" title="TypeScript">
+  <img src="./assets/skills/React-Dark.svg" width="11%" alt="React" title="React">
+  <img src="./assets/skills/Electron.svg" width="11%" alt="Electron" title="Electron">
+  <img src="./assets/skills/RobloxStudio.svg" width="11%" alt="Roblox Studio" title="Roblox Studio">
 </p>
 
 ---
