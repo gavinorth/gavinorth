@@ -9,24 +9,55 @@
 
 ## Behind the screen
 
-<img align="right" width="22%" src="./assets/midnight.svg" alt="Vinyl record with a bat on its label">
+<a href="https://gavinorth.github.io/my-space.html"><img align="right" width="18%" src="./assets/midnight.svg" alt="Open my music room" title="Open my music room"></a>
 
 I'm **Gavinn**, a web developer and game creator.
 
-I got into coding because I wanted to know how games were made. These days I build websites, design Roblox landscapes and turn my love of music into desktop apps.
+I started coding to figure out how games were made. Now I build websites, shape landscapes in Roblox and make desktop apps for listening to music.
 
-My favorite details are the ones you can play with. Try spinning the [knot on my homepage](https://gavinorth.github.io/) or tapping the [birthday cake](https://mybirthdays-fawn.vercel.app/).
+Try dragging the [3D knot](https://gavinorth.github.io/) or click the vinyl to see [what’s playing](https://gavinorth.github.io/my-space.html).
 
 <br clear="right">
 
-## Selected work
+<img src="./assets/gotham.svg" width="100%" alt="Gotham at night — select a project below to open its case file">
 
-| Project | What I built |
-| :--- | :--- |
-| [**Art of Music**](https://github.com/gavinorth/artofmusic) | A desktop music player with a vinyl turntable, lyrics and a compact listening mode. |
-| [**GreenHolic**](https://www.roblox.com/id/games/91083812558571/GreenHolic) | A Roblox landscape with a winding river, a forest and a red wooden bridge. |
-| [**MyBirthday**](https://github.com/gavinorth/MyBirthday) | A birthday greeting that opens with a terminal sequence and unfolds into a 3D scene. |
-| [**Romeo & Juliet**](https://github.com/gavinorth/web-married-rj) | A wedding invitation told through illustrations, video and a scrolling story. |
+<details open>
+<summary><kbd>01</kbd> &nbsp; <strong>Art of Music</strong> &nbsp; · &nbsp; <em>Desktop app</em></summary>
+
+> A turntable that fits on a desktop. Switch between a full vinyl player and a compact view while keeping lyrics close at hand.
+>
+> [Get the Windows app ↗](https://github.com/gavinorth/artofmusic)
+
+</details>
+
+<details>
+<summary><kbd>02</kbd> &nbsp; <strong>GreenHolic</strong> &nbsp; · &nbsp; <em>Roblox world</em></summary>
+
+> I built a forest around a river, then used a red wooden bridge to draw players across the water. Look for the bird in the branches.
+>
+> [Explore the forest ↗](https://www.roblox.com/id/games/91083812558571/GreenHolic)
+
+</details>
+
+<details>
+<summary><kbd>03</kbd> &nbsp; <strong>MyBirthday</strong> &nbsp; · &nbsp; <em>Interactive greeting</em></summary>
+
+> A terminal types out a birthday message. Press Space to reveal a 3D cake, then tap it a few times to see how it reacts.
+>
+> [Try the surprise ↗](https://mybirthdays-fawn.vercel.app/) &nbsp; / &nbsp; [Source](https://github.com/gavinorth/MyBirthday)
+
+</details>
+
+<details>
+<summary><kbd>04</kbd> &nbsp; <strong>Romeo & Juliet</strong> &nbsp; · &nbsp; <em>Web invitation</em></summary>
+
+> A moonlit wedding invitation in burgundy and gold. Scroll from the opening illustration to the photo gallery and invitation film.
+>
+> [Open the invitation ↗](https://web-married-rj.vercel.app/) &nbsp; / &nbsp; [Source](https://github.com/gavinorth/web-married-rj)
+
+</details>
+
+<h3 align="center">Utility belt</h3>
 
 <p align="center">
   <img src="./assets/skills/HTML.svg" width="36" alt="HTML" title="HTML">
@@ -41,7 +72,28 @@ My favorite details are the ones you can play with. Try spinning the [knot on my
 
 ---
 
+<details>
+<summary><strong>◆ &nbsp; The Riddler left a message</strong> &nbsp; <samp>22 · 09 · 14 · 25 · 12</samp></summary>
+
+I have grooves but no roads. I spin without going anywhere. Drop a needle and I sing. What am I?
+
+<details>
+<summary>Reveal a clue</summary>
+
+A = 1, B = 2 … Z = 26.
+
+</details>
+
+<details>
+<summary>Check your answer</summary>
+
+**VINYL.** Find the record above and click it to enter the music room.
+
+</details>
+</details>
+
 <p align="center">
-  <strong>Have an idea for a website or a game?</strong><br>
-  <a href="https://gavinorth.github.io/kontak.html">Get in touch ↗</a>
+  <strong>Send a signal</strong><br>
+  <a href="https://gavinorth.github.io/kontak.html">Get in touch ↗</a> &nbsp; / &nbsp;
+  <a href="https://gavinorth.github.io/proyek.html">All projects ↗</a>
 </p>
