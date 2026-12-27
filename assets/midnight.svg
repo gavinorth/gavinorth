@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+ <defs>
+  <linearGradient id="wax" x2="1" y2=".7">
+   <stop stop-color="#07080a"/><stop offset=".25" stop-color="#48494c"/><stop offset=".48" stop-color="#101114"/><stop offset=".74" stop-color="#38393d"/><stop offset="1" stop-color="#090a0b"/>
+  </linearGradient>
+  <path id="star" d="M0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0 Q-1 -1 0 -13" fill="#fff6e6" stroke="#121212" stroke-width="1"/>
+ </defs>
+ <circle cx="100" cy="100" r="87" stroke="#101010" stroke-width="6"/>
+ <circle cx="100" cy="100" r="86" stroke="#fff6e6" stroke-width="5" fill="url(#wax)"/>
+ <g fill="none" stroke="#fff6e6" opacity=".32" transform="translate(100 100)">
+  <circle r="76"/><circle r="72"/><circle r="65"/><circle r="61"/><circle r="57"/><circle r="50"/><circle r="46"/><circle r="40"/>
+ </g>
+ <circle cx="100" cy="100" r="34" fill="#fff6e6"/>
+ <path fill="#101010" d="M69 90 Q85 87 95 96 L96 88 L99 92 H101 L104 88 L105 96 Q115 87 131 90 Q121 94 122 104 Q113 101 110 110 Q104 108 100 118 Q96 108 90 110 Q87 101 78 104 Q79 94 69 90"/>
+ <circle cx="100" cy="100" r="2" fill="#fff6e6"/>
+ <use href="#star" transform="translate(158 35) scale(1.8)"/><use href="#star" x="181" y="53"/><use href="#star" transform="translate(32 153) scale(1.55)"/>
+</svg>
