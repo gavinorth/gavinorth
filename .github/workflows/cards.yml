@@ -25,7 +25,7 @@ jobs:
           git show "$old:statistics.svg" > output/statistics.svg
           node cards.mjs output
           export GIT_INDEX_FILE="$RUNNER_TEMP/card-index"
-          git --work-tree="$PWD/output" add -f -- statistics.svg vinyl.svg
+          git --work-tree="$PWD/output" add -f -- statistics.svg vinyl.svg statistics-still.svg vinyl-still.svg
           tree=$(git write-tree)
           if [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then exit 0; fi
           git config user.name gavinorth

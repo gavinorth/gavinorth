@@ -81,3 +81,12 @@ else {
  const file=dir+'/statistics.svg';
  if(process.argv.includes('--stats') || !fs.existsSync(file) || !fs.readFileSync(file,'utf8').includes(new Date().toISOString().slice(0,10)))await stats();
 }
+// Explicit static alternatives for browsers that isolate SVG media queries.
+for(const name of ['signal','vinyl','statistics']){
+ const path=dir+'/'+name+'.svg';
+ if(!fs.existsSync(path))continue;
+ const still=fs.readFileSync(path,'utf8')
+   .replace(/animation:[^;}]+/g,'animation:none')
+   .replace('<style>','<style>.flight{display:none}');
+ fs.writeFileSync(dir+'/'+name+'-still.svg',still);
+}

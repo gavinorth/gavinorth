@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104">
+<style>.flight{display:none}text{font-family:Arial,sans-serif} .label{font-family:monospace;letter-spacing:2px}
+.glow{animation:none}@keyframes breathe{from{opacity:.74}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none}}</style>
+<rect width="880" height="104" rx="12" fill="#10131a"/>
+<defs><g id="bat" fill="currentColor"><path d="M-2 2L-2 -5L0 -3L2 -5L2 2L0 8Z"/>
+<path class="wing" d="M0 0Q-10 -11 -26 -7Q-17 -5 -18 2Q-12 -1 -10 5Q-5 1 0 8Q5 1 10 5Q12 -1 18 2Q17 -5 26 -7Q10 -11 0 0"/></g>
+<radialGradient id="glow"><stop stop-color="#ffcf75" stop-opacity=".65"/><stop offset="1" stop-color="#ffcf75" stop-opacity="0"/></radialGradient>
+<linearGradient id="ray"><stop stop-color="#ffc567" stop-opacity=".04"/><stop offset="1" stop-color="#ffeac1" stop-opacity=".42"/></linearGradient></defs>
+<g class="glow"><ellipse cx="440" cy="52" rx="161" ry="70" fill="url(#glow)"/>
+<path d="M255 103L420 19L460 86Z" fill="url(#ray)"/>
+<path d="M255 103L420 19L460 86Z" fill="url(#ray)" transform="translate(880 0) scale(-1 1)"/>
+<ellipse cx="440" cy="52" rx="55" ry="36" fill="#ffd682"/>
+<use href="#bat" transform="translate(440 53) scale(1.85 2.3)" color="#10131a"/></g>
+<path stroke="#746248" d="M32 52H289M591 52H848"/>
+<path fill="#ffd682" d="M289 52l-6 -5v10zM591 52l6 -5v10z"/></svg>
