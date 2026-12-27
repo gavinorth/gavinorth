@@ -35,6 +35,7 @@ My favorite details are the ones you can play with. Try spinning the [knot on my
   <img src="./assets/skills/TypeScript.svg" width="36" alt="TypeScript" title="TypeScript">
   <img src="./assets/skills/React-Dark.svg" width="36" alt="React" title="React">
   <img src="./assets/skills/Electron.svg" width="36" alt="Electron" title="Electron">
+  <img src="./assets/skills/Lua-Dark.svg" width="36" alt="Lua" title="Lua">
   <img src="./assets/skills/RobloxStudio.svg" width="36" alt="Roblox Studio" title="Roblox Studio">
 </p>
 
