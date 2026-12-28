@@ -66,6 +66,7 @@ Try dragging the [3D knot](https://gavinorth.github.io/) or click the vinyl to s
   <img src="./assets/skills/TypeScript.svg" width="36" alt="TypeScript" title="TypeScript">
   <img src="./assets/skills/React-Dark.svg" width="36" alt="React" title="React">
   <img src="./assets/skills/Electron.svg" width="36" alt="Electron" title="Electron">
+  <img src="./assets/skills/Python-Dark.svg" width="36" alt="Python" title="Python">
   <img src="./assets/skills/Lua-Dark.svg" width="36" alt="Lua" title="Lua">
   <img src="./assets/skills/RobloxStudio.svg" width="36" alt="Roblox Studio" title="Roblox Studio">
 </p>
