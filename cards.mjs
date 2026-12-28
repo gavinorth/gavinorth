@@ -27,24 +27,6 @@ const signal=()=>save('signal',104,`<defs>${bat}
 <path fill="${gold}" d="M289 52l-6 -5v10zM591 52l6 -5v10z"/>`,
 '.glow{animation:breathe 5s ease-in-out infinite alternate}@keyframes breathe{from{opacity:.74}to{opacity:1}}');
 
-function music(item,unavailable=false){
- const trim=(s,n)=>Array.from(String(s).replace(/[\x00-\x1f]/g,' ')).slice(0,n).join('');
- const title=item?trim(item.song,38):unavailable?'Signal unavailable':'Nothing playing right now';
- const artist=item?trim(item.artist,52):'Open the music room for live activity';
- const stamp=item?new Date().toISOString().slice(5,16).replace('T',' ')+' UTC':'MY SPACE ↗';
- const vinyl=fs.readFileSync('assets/midnight.svg','utf8').split('<svg')[1].split('>').slice(1).join('>').split('</svg')[0];
- const fit=(s,n)=>s.length>n||/[^\x00-\x7f]/.test(s)&&s.length>16?'textLength="520" lengthAdjust="spacingAndGlyphs"':'';
- save('vinyl',186,`<g transform="translate(14 3) scale(.9)"><g class="disc">${vinyl}</g></g>
- ${label(220,41,item?'SPOTIFY / NOW PLAYING':'SPOTIFY / ON STANDBY')}
- ${text(220,85,30,title,paper,'font-weight="bold" '+fit(title,27))}
- ${text(220,116,19,artist,dim,fit(artist,43))}
- ${label(220,155,stamp,dim)}
- ${seq(17,i=>`<rect x="${645+i*11}" y="${153-(i%5)*3}" width="6" height="${5+(i%5)*3}" fill="${gold}" rx="3" class="bar" style="animation-delay:-${i*.31}s"/>`)}
- <path stroke="${gold}" stroke-width="3" fill="none" d="M808 56l23 -23m-20 0h20v20"/>`,
- `.disc{transform-origin:100px 100px;animation:rotate 18s linear infinite}
- @keyframes rotate{to{transform:rotate(360deg)}}
- ${item?'.bar{transform-box:fill-box;transform-origin:bottom;animation:eq .65s ease-in-out infinite alternate}@keyframes eq{to{transform:scaleY(1.7)}}':''}`);
-}
 async function get(url,json=true){
  const res=await fetch(url,{headers:{'User-Agent':'gavinorth-profile'},signal:AbortSignal.timeout(15000)});
  if(!res.ok)throw Error('HTTP '+res.status+' from '+new URL(url).hostname);
@@ -74,15 +56,9 @@ async function stats(){
  @media(prefers-reduced-motion:reduce){.flight{display:none}}`);
 }
 if(process.argv.includes('--signal'))signal();
-if(process.argv.includes('--demo'))music({song:'Midnight',artist:'Test'});
-else {
- try{const {data}=await get('https://api.lanyard.rest/v1/users/1283724410909626400');music(data.listening_to_spotify && data.spotify)}
- catch{music(null,true)}
- const file=dir+'/statistics.svg';
- if(process.argv.includes('--stats') || !fs.existsSync(file) || !fs.readFileSync(file,'utf8').includes(new Date().toISOString().slice(0,10)))await stats();
-}
+await stats();
 // Explicit static alternatives for browsers that isolate SVG media queries.
-for(const name of ['signal','vinyl','statistics']){
+for(const name of ['signal','statistics']){
  const path=dir+'/'+name+'.svg';
  if(!fs.existsSync(path))continue;
  const still=fs.readFileSync(path,'utf8')

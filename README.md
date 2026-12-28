@@ -17,7 +17,7 @@ I started coding to figure out how games were made. Now I build websites, shape 
 
 Try dragging the [3D knot](https://gavinorth.github.io/) or click the vinyl to see [what’s playing](https://gavinorth.github.io/my-space.html).
 
-<a href="https://gavinorth.github.io/my-space.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gavinorth/gavinorth/profile-cards/vinyl-still.svg"><img src="https://raw.githubusercontent.com/gavinorth/gavinorth/profile-cards/vinyl.svg" width="100%" alt="Spotify snapshot — click to see live activity in My Space"></picture></a>
+<a href="https://gavinorth.github.io/my-space.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://gavinorth-spotify-card.vercel.app/api/spotify?motion=off"><img src="https://gavinorth-spotify-card.vercel.app/api/spotify" width="100%" alt="Spotify — refresh the profile for a new track or click for live activity"></picture></a>
 
 <img src="./assets/gotham.svg" width="100%" alt="Gotham at night — select a project below to open its case file">
 
